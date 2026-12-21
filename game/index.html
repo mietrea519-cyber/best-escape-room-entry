@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Tide Ledger — Escape the Sunken Customs House</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main id="stage">
+  <header id="topbar">
+    <div id="title-block">
+      <h1>THE TIDE LEDGER</h1>
+      <p>Escape the sunken customs house before the water takes the room.</p>
+    </div>
+    <div id="lock-strip" aria-label="Door locks">
+      <span class="lock-chip" id="chip-keypad">⌨ KEYPAD</span>
+      <span class="lock-chip" id="chip-padlock">🔒 PADLOCK</span>
+      <span class="lock-chip" id="chip-chain">⛓ CHAIN WHEEL</span>
+    </div>
+    <div id="clock-box">
+      <div id="timer">00:00</div>
+      <button id="hint-btn" type="button">Hint</button>
+      <button id="sound-btn" type="button">Sound: on</button>
+    </div>
+  </header>
+
+  <section id="room-wrap">
+    <canvas id="room" width="1280" height="528"></canvas>
+    <div id="hover-label" hidden></div>
+    <div id="closeup" hidden></div>
+    <div id="win-screen" hidden></div>
+    <div id="intro">
+      <div class="intro-card">
+        <p class="intro-kicker">ONE ROOM · THREE LOCKS · THE TIDE IS COMING IN</p>
+        <h2>The Tide Ledger</h2>
+        <p>The night clerk locked the customs house from the outside — or the sea did.
+           Everything you need is already in this room, most of it in plain sight:
+           a tide chart, a stopped clock, a crooked painting, and a door held by
+           a <strong>keypad</strong>, a <strong>brass padlock</strong> and a <strong>chain wheel</strong>.</p>
+        <p class="intro-how">Click objects to examine them. Click an inventory item, then click
+           where to use it. Hints unlock once you have been stuck a while, and cost 30 seconds.</p>
+        <button id="start-btn" type="button">Begin the escape</button>
+      </div>
+    </div>
+  </section>
+
+  <footer id="bottombar">
+    <div id="objective"><span>OBJECTIVE</span><p id="objective-text">Find a way through the customs door.</p></div>
+    <div id="message" role="status">The water is already over your shoes.</div>
+    <div id="inventory" aria-label="Inventory">
+      <span class="inv-label">INVENTORY</span>
+      <div id="inv-slots"></div>
+    </div>
+  </footer>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
